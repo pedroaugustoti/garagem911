@@ -23,7 +23,7 @@ export default function MapScreen() {
       let loc = await Location.getCurrentPositionAsync({});
       setLocation(loc);
 
-      // 2. Simula oficinas mecânicas próximas baseadas na sua localização real
+      // 2. Simula oficinas mecânicas próximas baseadas na localização real
       setMechanics([
         {
           id: 1,
